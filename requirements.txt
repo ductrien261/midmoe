@@ -1,0 +1,18 @@
+# Tested on the Kaggle Python image (GPU T4 x2), December 2026
+numpy
+pandas
+pyarrow
+scipy
+torch
+lightgbm
+transformers
+tqdm
+matplotlib
+seaborn
+yfinance
+requests
+beautifulsoup4
+# Vietnamese data only
+vnstock
+pandas-ta
+pyvi
