@@ -1,4 +1,5 @@
 # A Multimodal Hierarchical Mixture of Experts for Cross-Sectional Stock Ranking
+[![DOI](https://zenodo.org/badge/github/1481919124.svg)](https://doi.org/10.5281/zenodo.24778483)
 
 This repository contains the code for **MIDMoE** (multimodal-information-driven mixture of experts), a model for daily cross-sectional stock ranking built around a *market cube*: a three-dimensional volume that arranges sector-ordered stocks, technical indicators and look-back days, encoded with 3D convolutions. It accompanies the manuscript
 
