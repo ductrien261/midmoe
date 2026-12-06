@@ -1,5 +1,4 @@
 # A Multimodal Hierarchical Mixture of Experts for Cross-Sectional Stock Ranking
-[![DOI](https://zenodo.org/badge/github/1481919124.svg)](https://doi.org/10.5281/zenodo.24778483)
 
 This repository contains the code for **MIDMoE** (multimodal-information-driven mixture of experts), a model for daily cross-sectional stock ranking built around a *market cube*: a three-dimensional volume that arranges sector-ordered stocks, technical indicators and look-back days, encoded with 3D convolutions. It accompanies the manuscript
 
@@ -88,7 +87,7 @@ Each notebook reads the outputs of the notebooks it depends on as Kaggle inputs;
 | 2 | `midmoe-p2-master-stockmixer` | Tunes and trains MASTER and StockMixer with their original objectives | Baselines in Table 5 |
 | 2 | `midmoe-p2-final` | Trains the selected configurations with ten seeds at both horizons | Predictions reused by `p2-final-v2` |
 | 3 | `midmoe-p2-final-v2` | Final runs (all neural baselines with the ranking loss of MIDMoE, DHMoE with both objectives), test-year tables, paired tests with Holm correction, model confidence set, PSR and DSR | Tables 5 and 6, Sec. 5.1–5.2 |
-| 4 | `midmoe-p2-ablation` | 21 ablation variants × ten seeds at the daily horizon, tested against the full model | Table 8, Sec. 5.4 |
+| 4 | `midmoe-p2-ablation` | Ablation variants × ten seeds at the one-day and five-day horizons, tested against the full model | Table 8, Sec. 5.4 |
 | 4 | `midmoe-p3-eval` | Rule-based strategies, next-open execution, and the 2020 out-of-period check | Tables 5 and 7, Sec. 5.3 |
 | 4 | `midmoe-p4-vn-transfer` | U.S. source models, six transfer conditions × two horizons × ten seeds, data-budget runs, non-inferiority tests | Table 9, Sec. 6 |
 | 5 | `midmoe-p5-figures` | All figures of the paper | Figures |
