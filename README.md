@@ -99,6 +99,16 @@ The notebooks are stored with their outputs, so the printed tables can be checke
 
 The processed data are available on Kaggle: **[dtrienn/midmoe-processed-data](https://www.kaggle.com/datasets/dtrienn/midmoe-processed-data)**. For both markets they include the look-back windows and labels for both horizons, the normalized features, the market cubes, the news sentiment features, the industry graphs, the ticker lists and the split dates.
 
+The dataset keeps the folder names expected by the code:
+
+| Folder | Produced by | Contents |
+|---|---|---|
+| `us_v2/` | `midmoe-p1-us-data` | U.S. cubes and labels (`train`, `val`, `test`, `y2020`), ticker order, sector map and graph, normalization parameters, universe selection log, news alignment report |
+| `vn_v2/` | `midmoe-p1-vn-data` | Vietnamese cubes and labels (`train`, `test`), ticker order, industry graph, normalization parameters, news alignment report |
+| `news_sent/` | `midmoe-p2-news-sentiment` | Ten daily FinBERT sentiment features per U.S. stock for each split |
+
+Headline and article texts and raw prices are not included. Notebooks that need them (`p1-*`, `p2-news-sentiment`, and the next-open evaluation in `p3-eval`) rebuild them from the original sources.
+
 The raw data come from public sources and are not redistributed:
 
 | Source | Used for |
